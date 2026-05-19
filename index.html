@@ -17,7 +17,7 @@
             justify-content: center;
             padding: 20px;
         }
-        .container { max-width: 800px; text-align: center; }
+        .container { max-width: 900px; text-align: center; }
         h1 {
             font-size: 3.5em;
             color: #e94560;
@@ -37,15 +37,33 @@
             border: 2px solid #e94560;
             border-radius: 12px;
             padding: 25px 30px;
-            width: 280px;
+            width: 260px;
             transition: transform 0.3s, background 0.3s;
         }
         .game-card:hover {
             transform: translateY(-5px);
             background: rgba(233,69,96,0.15);
         }
+        .game-card.featured {
+            border-color: #f5c542;
+            width: 280px;
+        }
+        .game-card.featured:hover {
+            background: rgba(245,197,66,0.12);
+        }
         .game-card h2 { color: #e94560; margin-bottom: 10px; font-size: 1.4em; }
+        .game-card.featured h2 { color: #f5c542; }
         .game-card p { color: #ccc; margin-bottom: 15px; font-size: 0.95em; }
+        .badge {
+            display: inline-block;
+            background: #f5c542;
+            color: #1a1a2e;
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 0.75em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
         .btn {
             display: inline-block;
             background: #e94560;
@@ -57,12 +75,17 @@
             transition: background 0.3s;
         }
         .btn:hover { background: #c13651; }
+        .btn.btn-gold {
+            background: #f5c542;
+            color: #1a1a2e;
+        }
+        .btn.btn-gold:hover { background: #d4a832; }
         .footer {
             margin-top: 50px;
             padding-top: 20px;
             border-top: 1px solid rgba(255,255,255,0.1);
             width: 100%;
-            max-width: 800px;
+            max-width: 900px;
             text-align: center;
             color: #888;
             font-size: 0.9em;
@@ -70,16 +93,24 @@
         .footer a { color: #e94560; text-decoration: none; margin: 0 10px; }
         @media (max-width: 600px) {
             h1 { font-size: 2.5em; }
-            .game-card { width: 100%; }
+            .game-card, .game-card.featured { width: 100%; }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>⚽ ilkem Game Design</h1>
-        <p class="subtitle">Mobile Games by İlkem Yalçın</p>
+        <h1>ilkem Game Design</h1>
+        <p class="subtitle">Mobile Games by ilkem Game Design</p>
 
         <div class="games">
+
+            <div class="game-card featured">
+                <span class="badge">NEW</span>
+                <h2>Genius Kids</h2>
+                <p>Educational game for kids ages 3-8. 10 mini-games with colors, numbers, letters, math and more!</p>
+                <a href="https://play.google.com/store/apps/details?id=com.ilkemgamedesign.geniuskids" class="btn btn-gold">Download</a>
+            </div>
+
             <div class="game-card">
                 <h2>Offside Call</h2>
                 <p>Football referee simulator with VAR, offside decisions and career mode.</p>
@@ -91,13 +122,15 @@
                 <p>Try the free demo version with 4 matches and learn the basics of the game.</p>
                 <a href="https://play.google.com/store/apps/details?id=com.ilkemgamedesign.OffsideCallDemo" class="btn">Download</a>
             </div>
+
         </div>
     </div>
 
     <div class="footer">
-        <p>© 2026 ilkem Game Design. All rights reserved.</p>
+        <p>&copy; 2026 ilkem Game Design. All rights reserved.</p>
         <p style="margin-top: 10px;">
-            <a href="https://ilkemgamedesign.github.io/offsidecall-privacy/">Privacy Policy</a> |
+            <a href="https://ilkemgamedesign.github.io/geniuskids-privacy/">Genius Kids Privacy</a> |
+            <a href="https://ilkemgamedesign.github.io/offsidecall-privacy/">Offside Call Privacy</a> |
             <a href="mailto:ilkemgamedesign@gmail.com">Contact</a>
         </p>
     </div>
